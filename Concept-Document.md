@@ -54,6 +54,6 @@ This is a game that can be built in different periods. The background of the gam
 
 The basement of the room, the cellar of the savage, the prison of the city, the sewer, the trench of the soldiers, the classroom of the school, and everything that can be related to the confined space can be the place where the game takes place
 
-### 4.2 Player’s Role {#9}
+### 4.2 Player’s Role
 
 one of the roles is a student, who need to decide how to use the objects around to prevent the robbers from entering the room and hurting themselves when the campus shooting happened.
