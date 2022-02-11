@@ -4,15 +4,15 @@
 
 ### 1 Game Overview
 
--TITLE: Leave me along
+- TITLE: Leave me along
 
--PLATFORM: PC Standalone
+- PLATFORM: PC Standalone
 
--GENRE: Action/Adventure
+- GENRE: Action/Adventure
 
--RATING: (E) ESRB
+- RATING: (E) ESRB
 
-TARGET: all gamers above 8
+- TARGET: all gamers above 8
 
 #### 1.1 High Concept
 
