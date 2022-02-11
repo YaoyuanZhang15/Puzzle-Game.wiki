@@ -14,7 +14,7 @@
      - [4.1 Game Setting](#8)
      - [4.2 Player’s Role](#9)
 
-## 1 Game Overview {#1}
+## 1 Game Overview 
 
 - TITLE: Leave me along
 
@@ -26,31 +26,31 @@
 
 - TARGET: all gamers above 8
 
-### 1.1 High Concept {#2}
+### 1.1 High Concept 
 
 Leave me along. It's a reverse escape game. Players need to use the items around them to trap themselves in a room or dungeon to prevent the attack of the enemy. Protagonists can become diverse, such as children, soldiers, elves, and even savages to prevent human capture.
 
-## 2 Game Features {#3}
+## 2 Game Features 
 
-### 2.1 Unique Selling Points {#4}
+### 2.1 Unique Selling Points 
 
 - Different perspective
 - several ending
 - A large number of interactive items
 
-## 3 Game Objectives {#5}
+## 3 Game Objectives 
 
 Players need to choose among many items that may help them. Different combinations of items may have different outcomes
 
-### 3.1 Sub-Objectives {#6}
+### 3.1 Sub-Objectives 
 
 Explore all possible outcomes to achieve success
 
-## 4 The Premise {#7}
+## 4 The Premise 
 
 This is a game that can be built in different periods. The background of the game can be in the middle ages, in World War I or World War II, or even now. The protagonists in each period have different reasons to not to escape and different enemies, but they have the same purpose.
 
-### 4.1 Game Setting {#8}
+### 4.1 Game Setting 
 
 The basement of the room, the cellar of the savage, the prison of the city, the sewer, the trench of the soldiers, the classroom of the school, and everything that can be related to the confined space can be the place where the game takes place
 
