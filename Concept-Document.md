@@ -16,6 +16,8 @@
 
 #### 1.1 High Concept
 
+Leave me along. It's a reverse escape game. Players need to use the items around them to trap themselves in a room or dungeon to prevent the attack of the enemy. Protagonists can become diverse, such as children, soldiers, elves, and even savages to prevent human capture.
+
 ### 2 Game Features
 
 #### 2.1 Unique Selling Points
