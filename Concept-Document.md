@@ -16,7 +16,7 @@
 
 ## 1 Game Overview 
 
-- TITLE: Leave me along
+- TITLE: MazeBall
 
 - PLATFORM: PC Standalone
 
@@ -28,32 +28,32 @@
 
 ### 1.1 High Concept 
 
-Leave me along. It's a reverse escape game. Players need to use the items around them to trap themselves in a room or dungeon to prevent the attack of the enemy. Protagonists can become diverse, such as children, soldiers, elves, and even savages to prevent human capture.
+Mazeball is a strategy game. Players need to move the ad on the keyboard to control the box, make the small ball move according to gravity to complete the goal, and finally enter the next level.
 
 ## 2 Game Features 
 
 ### 2.1 Unique Selling Points 
 
-- Different perspective
-- several ending
-- A large number of interactive items
+- Interesting operation mode
+- Combination of multiple mechanism
+- Lovely painting style
 
 ## 3 Game Objectives 
 
-Players need to choose among many items that may help them. Different combinations of items may have different outcomes
+Players need to use different methods to achieve goals when facing different problems, and some of the mechanical devices are used to confuse players.
 
 ### 3.1 Sub-Objectives 
 
-Explore all possible outcomes to achieve success
+Achieve all rewards and achievements.
 
 ## 4 The Premise 
 
-This is a game that can be built in different periods. The background of the game can be in the middle ages, in World War I or World War II, or even now. The protagonists in each period have different reasons to not to escape and different enemies, but they have the same purpose.
+The design inspiration of this game comes from the toy in childhood. It also rotates the toy and uses gravity to make the ball move. My idea is to put it into the game and add some elements that cannot be added in real life to make players pick up the happiness of childhood.
 
 ### 4.1 Game Setting 
 
-The basement of the room, the cellar of the savage, the prison of the city, the sewer, the trench of the soldiers, the classroom of the school, and everything that can be related to the confined space can be the place where the game takes place
+The background of the game can vary, and the mechanical devices will also change, such as portal, spike, cloning device, switch, turret, water and various devices that can change the scene.
 
 ### 4.2 Player’s Role
 
-one of the roles is a student, who need to decide how to use the objects around to prevent the robbers from entering the room and hurting themselves when the campus shooting happened.
+The owner who controls this toy, because it is directed by children, so the items and scenes will be designed to be more lovely. Even if the ball is damaged in the game, it will revive, so as not to let the player start again. You can also get a leisure experience after busy work.
